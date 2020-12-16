@@ -75,7 +75,8 @@ https://downloads.ubiquityrobotics.com/pi.html
 
 
 #### Unsolved issues
-As on Ubuntu mate the Rviz crashes when loading stl files. in addition, I couldn't initialize an empty world in Gazebo 
+- As on Ubuntu mate the Rviz crashes when loading stl files
+- In addition, I couldn't initialize an empty world in Gazebo 
 
 
 
