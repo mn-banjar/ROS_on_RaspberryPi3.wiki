@@ -1,6 +1,6 @@
 # ROS on Raspberry Pi 3, systems and alternatives
 
-This content will focus on the pros and cons of using various Linux based systems to set up ROS, using Raspberry Pi 4 is better and mostly you can install the Ubuntu Desktop directly
+This content will focus on the pros and cons of using various Linux based systems to set up ROS (Robot Operating System), using Raspberry Pi 4 is better and mostly you can install the Ubuntu Desktop directly
 
 I prefer to use ROS kinetic
 
