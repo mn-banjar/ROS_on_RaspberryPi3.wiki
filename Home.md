@@ -26,7 +26,7 @@ https://github.com/assimp/assimp/releases/tag/v4.1.0/
 by changing the CONF_SWAPSIZE parameter in /etc/dphys-swapfile followed by a reboot
 
 
-#### Unsolved issues
+### Unsolved issues
 - I tried to install the simulation tool Gazebo in this version but I faced a lot of issues 
 - Also I couldn't install the Moveit from the source 
 
@@ -58,7 +58,7 @@ This article is also helpful
 https://www.intorobotics.com/how-to-install-ros-kinetic-on-raspberry-pi-3-ubuntu-mate/
 
 
-#### Unsolved issues
+### Unsolved issues
 Rviz crashes when loading stl files, I published this question on ROS answer 
 
 https://answers.ros.org/question/367554/rviz-crashes-when-loading-stl-files-on-ubuntu-mate/
@@ -74,7 +74,7 @@ you can install the Raspberry Pi image from the official website
 https://downloads.ubiquityrobotics.com/pi.html
 
 
-#### Unsolved issues
+### Unsolved issues
 - As on Ubuntu mate the Rviz crashes when loading stl files
 - In addition, I couldn't initialize an empty world in Gazebo 
 
