@@ -1,4 +1,4 @@
-# ROS on Raspberry Pi 3, systems and alternatives
+# ROS kinetic on Raspberry Pi 3, systems and alternatives
 
 This content will focus on the pros and cons of using various Linux based systems to set up ROS (Robot Operating System), using Raspberry Pi 4 is better and mostly you can install the Ubuntu Desktop directly
 
@@ -6,31 +6,8 @@ I prefer to use ROS kinetic
 
 
 ## 1) Raspberry Pi OS (previously called Raspbian)
-This is the official operating system for Raspberry Pi. If you prefer to use the GPIO while running ROS, you can install the ROS melodic from its source.
-
-Notice that you have to install the system from its source, this means you can't use the binaries for installation and you have to compile all the packages 
 
 ROS kinetic is no longer used in Raspberry Pi OS
-
-
-### How to install 
-Follow these steps:
-
-https://www.hackster.io/dmitrywat/ros-melodic-on-raspberry-pi-4-debian-buster-rplidar-a1m8-0d63d1
-
-#### Solved issues 
-- another version of assimp
-
-https://github.com/assimp/assimp/releases/tag/v4.1.0/
-
-- increasing the swap size
-
-by changing the CONF_SWAPSIZE parameter in /etc/dphys-swapfile followed by a reboot
-
-
-### Unsolved issues
-- I tried to install the simulation tool Gazebo in this version but I faced a lot of issues 
-- Also I couldn't install the Moveit from the source 
 
 
 
