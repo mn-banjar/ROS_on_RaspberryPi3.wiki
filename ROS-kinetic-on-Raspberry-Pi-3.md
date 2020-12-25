@@ -1,7 +1,4 @@
 
-This content will focus on the pros and cons of using various Linux based systems to set up ROS (Robot Operating System) and installing the kinetic disto.
-
-
 # 1) Raspberry Pi OS (previously called Raspbian)
 
 ROS kinetic is no longer used in Raspberry Pi OS
