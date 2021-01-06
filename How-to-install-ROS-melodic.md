@@ -4,7 +4,7 @@
 
 https://releases.ubuntu-mate.org/archived/bionic/armhf/
 
-![ubuntu_mate](ubuntu_mate.png)
+![](https://github.com/mn-banjar/ROS_on_RaspberryPi3/blob/main/ubuntu_mate.png)
 
 1- install Raspberry Pi image
 
