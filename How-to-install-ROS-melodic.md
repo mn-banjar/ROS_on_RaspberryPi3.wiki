@@ -26,10 +26,8 @@ Step 2: Check the checkboxes to repositories to allow "restricted," "universe," 
 
 ![](https://github.com/mn-banjar/ROS_on_RaspberryPi3/blob/main/ubuntu_software.png)
 
-6- install ROS melodic
+6- install ROS melodic, copy the instructions and paste on the terminal window
 
 http://wiki.ros.org/melodic/Installation/Ubuntu
-
-copy the instructions and paste on the terminal window
 
 ![](https://github.com/mn-banjar/ROS_on_RaspberryPi3/blob/main/ubunut_mate_terminal.png)
