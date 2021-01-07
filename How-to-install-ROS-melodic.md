@@ -16,6 +16,8 @@ https://www.raspberrypi.org/software/
 
 4- plug the SD card in your Raspberry Pi and install ubuntu mate, follow the installation steps it is straightforward
 
+![](https://github.com/mn-banjar/ROS_on_RaspberryPi3/blob/main/install_ubuntu_mate.png)
+
 5- prepare the ubuntu mate system
 
 Step 1: Go to System -> Administration -> Software & Updates
