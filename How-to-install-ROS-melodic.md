@@ -31,3 +31,33 @@ Step 2: Check the checkboxes to repositories to allow "restricted," "universe," 
 http://wiki.ros.org/melodic/Installation/Ubuntu
 
 ![](https://github.com/mn-banjar/ROS_on_RaspberryPi3/blob/main/ubunut_mate_terminal.png)
+
+
+
+# On Virtualbox 
+
+1- download VirtualBox
+
+https://www.virtualbox.org/wiki/Downloads
+
+2- download Ubuntu 18.04 desktop image
+
+* Ubuntu (64 bit)
+
+https://releases.ubuntu.com/bionic/
+
+* Ubuntu mate (64 bit)
+
+https://ubuntu-mate.org/download/amd64/bionic/
+
+3- create the virtual machine
+
+see the system requirements 
+
+https://help.ubuntu.com/community/Installation/SystemRequirements
+
+https://ubuntu-mate.org/about/requirements/
+
+4- install ROS melodic, copy the instructions and paste on the terminal window
+
+http://wiki.ros.org/melodic/Installation/Ubuntu
