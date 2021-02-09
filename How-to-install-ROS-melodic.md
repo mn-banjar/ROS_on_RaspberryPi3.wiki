@@ -1,4 +1,4 @@
-# On Raspberry Pi
+# On Raspberry Pi 3 & 4
 
 1- download ubuntu mate image version 18.04
 
